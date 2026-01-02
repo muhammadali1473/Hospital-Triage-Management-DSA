@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+data/queue_data.json
+*.log
+
+# Test files (optional - remove if you want to include them)
+# test_backend.cpp
+# test_backend.exe
+# test_frontend.py
+# test_your_project.py
+
